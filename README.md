@@ -18,30 +18,34 @@
 
 ## 🧠 Learning & Proof of Work
 
-- 👻 **DAI from Scratch**  
+- 🐾 **Zealynx Academy**  
+Rebuilt the following protocols from scratch using Solidity and Foundry 0.8.35 at [Zealynx Academy](https://academy.zealynx.io/):
+  - 🦄 Uniswap V2 - [Github](https://github.com/rosarioborgesi/uniswap-v2-from-scratch)
+
+- 🟡 **DAI**  
   Rebuilt the Multi Collateral DAI protocol with Solidity 0.8.35 and Foundry. I wrote unit and integration tests to understand how its core features work, including locking and unlocking collateral, borrowing and repaying DAI, liquidating vaults, and earning interest through the Dai Savings Rate (DSR).    
   🔗 [GitHub](https://github.com/rosarioborgesi/dai-from-scratch)
 
-- 👻 **Aaave V1 from Scratch**  
+- 👻 **Aaave V1**  
   Rebuilt the Aave V1 protocol using Solidity 0.8.30 and Foundry, with unit and integration tests to develop an in-depth understanding of its inner workings.  
   🔗 [GitHub](https://github.com/rosarioborgesi/aave-v1-from-scratch.git) | 🎥 [Video Walkthrough - Part 1](https://youtu.be/k8TRY5lcs8Q?si=LjjT_wlBzUSEuYvN) | 🎥 [Video Walkthrough - Part 2](https://youtu.be/aq2cMmibayI?si=AkKetkRGqJ-anapD)
 
-- 🦄 **Uniswap V1 From Scratch**  
+- 🦄 **Uniswap V1**  
   Rebuilt the protocol Uniswap V1 using Solidity 0.8.30 and Foundry.  
   Added unit, integration, fuzz, and invariant tests.  
   🔗 [GitHub](https://github.com/rosarioborgesi/uniswap-v1-from-scratch) | 🎥 [Video Walkthrough](https://youtu.be/eppikoMpB4A)
 
-- 🎓 **Cyfrin Updraft**  
-  Completed the Foundry Fundamentals, Advanced Foundry, and Web3 Wallet Security courses.  
-  🔗 [Profile](https://profiles.cyfrin.io/u/rosarioborgesi)
+- 🛡️ **OpenZeppelin Ethernaut**  
+  Solved 40 of 41 Ethernaut challenges.  
+  🔗 [GitHub](https://github.com/rosarioborgesi/ethernaut-challenges)
 
 - ⚒️ **Speedrun Ethereum**  
   Built full-stack Ethereum applications through hands-on challenges covering DEXs, lending, stablecoins, prediction markets, and ZK voting.  
   🔗 [Builder Profile](https://speedrunethereum.com/builders/0xce626A7dF0e36281e410Faa1808685BB17779741)
 
-- 🛡️ **OpenZeppelin Ethernaut**  
-  Solved 40 of 41 Ethernaut challenges.  
-  🔗 [GitHub](https://github.com/rosarioborgesi/ethernaut-challenges)
+- 🎓 **Cyfrin Updraft**  
+  Completed the Foundry Fundamentals, Advanced Foundry, and Web3 Wallet Security courses.  
+  🔗 [Profile](https://profiles.cyfrin.io/u/rosarioborgesi)
 
  ---
 
