@@ -20,7 +20,7 @@
 
 - 🐾 **Zealynx Academy**  
 Rebuilt the following protocols from scratch using Solidity and Foundry 0.8.35 at [Zealynx Academy](https://academy.zealynx.io/profile/borgesiros):
-  - 🦄 Uniswap V2 - [Github](https://github.com/rosarioborgesi/uniswap-v2-from-scratch)
+  - 🦄 Uniswap V2 - [Github](https://github.com/rosarioborgesi/uniswap-v2-from-scratch) | 🎥 [Video Walkthrough](https://www.youtube.com/watch?v=ZoyjYTr-5tU&t)
 
 - 🟡 **DAI**  
   Rebuilt the Multi Collateral DAI protocol with Solidity 0.8.35 and Foundry. I wrote unit and integration tests to understand how its core features work, including locking and unlocking collateral, borrowing and repaying DAI, liquidating vaults, and earning interest through the Dai Savings Rate (DSR).    
