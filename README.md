@@ -1,10 +1,10 @@
 # Rosario Borgesi
 
 ## ✨ About Me
-- Solidity Smart Contract Developer
-- Building DeFi and Web3 projects
+- I'm a smart contract developer focused on DeFi
+- On [YouTube](https://youtube.com/@rosarioborgesi), I explain how DeFi protocols work, line by line, using Foundry tests.
 - 10 years of experience as software engineer previously Web developer and Data engineer
-- Sharing my learning on [YouTube](https://youtube.com/@rosarioborgesi), [X](https://x.com/rosarioborgesi) and [Linkedin](https://www.linkedin.com/in/rosarioborgesi)
+- Sharing my journey on [X](https://x.com/rosarioborgesi) and [Linkedin](https://www.linkedin.com/in/rosarioborgesi)
 
 ---
 
