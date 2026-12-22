@@ -19,16 +19,16 @@
 ## 🧠 Learning & Proof of Work
 
 - 🐾 **Zealynx Academy**  
-Rebuilt the following protocols from scratch using Solidity 0.8.35 and Foundry at [Zealynx Academy](https://academy.zealynx.io/profile/borgesiros):
+Rebuilt the following protocols from scratch using Solidity 0.8.35 and Foundry at [Zealynx Academy](https://academy.zealynx.io/profile/borgesiros) with unit and integration tests:
   - 🦄 Uniswap V2 - [Github](https://github.com/rosarioborgesi/uniswap-v2-from-scratch) | 🎥 [Video Walkthrough](https://www.youtube.com/watch?v=ZoyjYTr-5tU&t)
   - 🟢 Compound V2 - [Github](https://github.com/rosarioborgesi/compound-v2-from-scratch) | 🎥 [Video Walkthrough](https://youtu.be/6ndjULs3cO4?si=nAeaPRLRLc847WQ5)
 
 - 🟡 **DAI**  
-  Rebuilt the Multi Collateral DAI protocol with Solidity 0.8.35 and Foundry. I wrote unit and integration tests to understand how its core features work, including locking and unlocking collateral, borrowing and repaying DAI, liquidating vaults, and earning interest through the Dai Savings Rate (DSR).    
+  Rebuilt the Multi Collateral DAI protocol with Solidity 0.8.35 and Foundry. I wrote unit and integration tests to understand how its core features work.    
   🔗 [GitHub](https://github.com/rosarioborgesi/dai-from-scratch)
 
 - 👻 **Aave V1**  
-  Rebuilt the Aave V1 protocol using Solidity 0.8.30 and Foundry, with unit and integration tests to develop an in-depth understanding of its inner workings.  
+  Rebuilt the Aave V1 protocol using Solidity 0.8.30 and Foundry, with unit and integration tests.  
   🔗 [GitHub](https://github.com/rosarioborgesi/aave-v1-from-scratch.git) | 🎥 [Video Walkthrough - Part 1](https://youtu.be/k8TRY5lcs8Q?si=LjjT_wlBzUSEuYvN) | 🎥 [Video Walkthrough - Part 2](https://youtu.be/aq2cMmibayI?si=AkKetkRGqJ-anapD)
 
 - 🦄 **Uniswap V1**  
