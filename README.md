@@ -19,7 +19,7 @@
 ## 🧠 Learning & Proof of Work
 
 - 🐾 **Zealynx Academy**  
-Rebuilt the following protocols from scratch using Solidity and Foundry 0.8.35 at [Zealynx Academy](https://academy.zealynx.io/profile/borgesiros):
+Rebuilt the following protocols from scratch using Solidity 0.8.35 and Foundry at [Zealynx Academy](https://academy.zealynx.io/profile/borgesiros):
   - 🦄 Uniswap V2 - [Github](https://github.com/rosarioborgesi/uniswap-v2-from-scratch) | 🎥 [Video Walkthrough](https://www.youtube.com/watch?v=ZoyjYTr-5tU&t)
   - 🟢 Compound V2 - [Github](https://github.com/rosarioborgesi/compound-v2-from-scratch) | 🎥 [Video Walkthrough](https://youtu.be/6ndjULs3cO4?si=nAeaPRLRLc847WQ5)
 
