@@ -2,7 +2,7 @@
 
 ## ✨ About Me
 - I'm a smart contract developer focused on DeFi
-- 10 years of experience as software engineer previously Web developer and Data engineer
+- 10 years of experience as software engineer, previously Web developer and Data engineer
 - On [YouTube](https://youtube.com/@rosarioborgesi), I explain how DeFi protocols work, line by line, using Foundry tests.
 - Sharing my journey on [X](https://x.com/rosarioborgesi) and [Linkedin](https://www.linkedin.com/in/rosarioborgesi)
 - I go live on [TikTok](https://www.tiktok.com/@rosarioborgesi) to talk about crypto.
