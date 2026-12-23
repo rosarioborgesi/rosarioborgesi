@@ -2,10 +2,10 @@
 
 ## ✨ About Me
 - I'm a smart contract developer focused on DeFi
-- On [YouTube](https://youtube.com/@rosarioborgesi), I explain how DeFi protocols work, line by line, using Foundry tests.
 - 10 years of experience as software engineer previously Web developer and Data engineer
+- On [YouTube](https://youtube.com/@rosarioborgesi), I explain how DeFi protocols work, line by line, using Foundry tests.
 - Sharing my journey on [X](https://x.com/rosarioborgesi) and [Linkedin](https://www.linkedin.com/in/rosarioborgesi)
-
+- I go live on [TikTok](https://www.tiktok.com/@rosarioborgesi) to talk about crypto.
 ---
 
 ## 🔧 Tech Stack
@@ -98,24 +98,27 @@ Rebuilt the following protocols from scratch using Solidity 0.8.35 and Foundry a
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Connect With Me
 <p align="left">
+  <a href="mailto:borgesiros@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
   <a href="https://x.com/rosarioborgesi">
-    <img src="https://img.shields.io/badge/twitter-000000?style=for-the-badge&logo=x&logoColor=white"/>
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="https://www.linkedin.com/in/rosarioborgesi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:borgesiros@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.youtube.com/@rosarioborgesi">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
-  <a href="https://farcaster.xyz/rosarioborgesi">
-    <img src="https://img.shields.io/badge/Farcaster-855DCD?style=for-the-badge"/>
+  <a href="https://www.tiktok.com/@rosarioborgesi">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
   </a>
   <a href="https://medium.com/@rosarioborgesi/">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+  </a>
+  <a href="https://farcaster.xyz/rosarioborgesi">
+    <img src="https://img.shields.io/badge/Farcaster-855DCD?style=for-the-badge&logo=farcaster&logoColor=white" alt="Farcaster"/>
   </a>
 </p>
